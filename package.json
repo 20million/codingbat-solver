@@ -1,0 +1,16 @@
+{
+  "name": "codingbat-solver",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "solve": "node solve.mjs",
+    "solve:visible": "HEADLESS=false node solve.mjs"
+  },
+  "author": "shankar krishnaiah <shankar@carenbloom.com>",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0",
+    "dotenv": "^17.3.1",
+    "playwright": "^1.58.2"
+  }
+}
